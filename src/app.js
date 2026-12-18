@@ -1,6 +1,7 @@
 // Sổ chi tiêu cá nhân. Chạy: node src/app.js <lệnh> [tham số]
 // Hợp đồng các lệnh (kết quả in ra, câu lỗi, mã thoát): docs/contract.md.
 const { listCommand } = require('./commands/list');
+const { totalCommand } = require('./commands/total');
 
 const USAGE = [
   'Cách dùng:',
@@ -12,6 +13,7 @@ const USAGE = [
 
 const COMMANDS = {
   list: listCommand,
+  total: totalCommand,
 };
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['list', '2026-12'].
