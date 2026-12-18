@@ -1,9 +1,11 @@
 # Quy ước dự án: Sổ chi tiêu cá nhân (`expenses`)
 
 ## Lệnh
-- `npm test`: chạy bộ test hợp đồng (`test/contract.test.js`, 18 ca).
+- `npm test`: chạy cả bộ test hợp đồng (`test/contract.test.js`, 18 ca) lẫn bộ test mở rộng (`test/budget.test.js`, 21 ca).
 - `node scripts/try.js list 2026-12`: chạy thử liệt kê khoản chi trên bản sao `data/` (mặc định `TODAY=2026-12-18`), không làm đổi dữ liệu thật.
 - `node scripts/try.js total 2026-12`: chạy thử tổng chi theo danh mục so với hạn mức trên bản sao `data/`.
+- `node scripts/try.js budget`: chạy thử xem hạn mức còn lại và mức chi mỗi ngày tháng hiện tại của cả tháng trên bản sao `data/`.
+- `node scripts/try.js budget an-uong`: chạy thử xem hạn mức còn lại và mức chi mỗi ngày tháng hiện tại của riêng một danh mục trên bản sao `data/`.
 - `node src/app.js <lệnh> [tham số]`: chạy trực tiếp CLI trên dữ liệu thật trong `data/`.
 
 ## Cấu trúc thư mục

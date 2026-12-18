@@ -4,6 +4,7 @@ const { addCommand } = require('./commands/add');
 const { listCommand } = require('./commands/list');
 const { totalCommand } = require('./commands/total');
 const { deleteCommand } = require('./commands/delete');
+const { budgetCommand } = require('./commands/budget');
 
 const USAGE = [
   'Cách dùng:',
@@ -11,6 +12,7 @@ const USAGE = [
   '  node src/app.js list [YYYY-MM]                                 các khoản chi của tháng',
   '  node src/app.js total [YYYY-MM]                                tổng theo danh mục so với hạn mức',
   '  node src/app.js delete <mã khoản chi>                          xóa một khoản chi của tháng này',
+  '  node src/app.js budget [mã danh mục]                           xem hạn mức còn lại và mức chi mỗi ngày tháng này',
 ];
 
 const COMMANDS = {
@@ -18,6 +20,7 @@ const COMMANDS = {
   list: listCommand,
   total: totalCommand,
   delete: deleteCommand,
+  budget: budgetCommand,
 };
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['list', '2026-12'].
