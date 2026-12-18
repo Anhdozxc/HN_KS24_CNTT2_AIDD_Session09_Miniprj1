@@ -3,6 +3,7 @@
 const { addCommand } = require('./commands/add');
 const { listCommand } = require('./commands/list');
 const { totalCommand } = require('./commands/total');
+const { deleteCommand } = require('./commands/delete');
 
 const USAGE = [
   'Cách dùng:',
@@ -16,6 +17,7 @@ const COMMANDS = {
   add: addCommand,
   list: listCommand,
   total: totalCommand,
+  delete: deleteCommand,
 };
 
 // Chạy một lệnh. params: mảng chữ sau "node src/app.js", ví dụ ['list', '2026-12'].
